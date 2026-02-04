@@ -76,3 +76,15 @@ Migrations/*Designer.cs
 tmp/
 temp/
 *.tmp
+
+####################################
+# .NET AppSettings / Secrets
+####################################
+appsettings.Development.json
+appsettings.*.Development.json
+appsettings.Production.json
+secrets.json
+
+# optional (ถ้าใช้ dotenv)
+.env
+.env.*

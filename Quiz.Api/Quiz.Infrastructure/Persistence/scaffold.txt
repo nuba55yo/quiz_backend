@@ -1,0 +1,2 @@
+﻿Scaffold-DbContext "Host=localhost;Port=5432;Database=postgres;Username=NestCleanApi;Password=admin1559;" Npgsql.EntityFrameworkCore.PostgreSQL -OutputDir Persistence\Entities -Context QuizDbContext -ContextDir Persistence -Schemas public -UseDatabaseNames -DataAnnotations -NoOnConfiguring -Force
+ 
